@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Ian Erfurt Rezende, desenvolvedor web e estudante de Técnico em Informática.">
+    <link rel="stylesheet" href="style.css">
+    <title>Portifólio - Ian Erfurt Rezende</title>
+    <script src="script.js" defer></script>
+</head>
+
+<body class="intro-pending">
+    <!-- PRIMEIRA TELA: estrutura visual preservada -->
+    <header id="header">
+        <div class="header-container">
+            <nav class="navbar" aria-label="Navegação principal">
+                <ul class="menu" id="main-menu">
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#educacao">Educação</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="https://docs.google.com/document/d/1dLyST-UietvR1T4mk_n7bnHF5I6LptZbHaThSfRIpYs/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Meu Currículo</a></li>
+                </ul>
+                <button class="mobile-menu-button" id="mobile-menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+                <label class="theme-switch" aria-label="Alternar tema claro e escuro">
+                    <input type="checkbox" id="check" onclick="dark()">
+                    <span class="slider"></span>
+                </label>
+            </nav>
+        </div>
+    </header>
+
+    <section class="Hero" id="hero">
+        <div class="hero-shell">
+            <div class="hero-copy">
+                <h1 class="txt hero-animate hero-delay-1">OLÁ, Eu sou</h1>
+                <h2 class="txt3 hero-animate hero-delay-2">Ian Erfurt Rezende</h2>
+                <h2 class="txt2 hero-animate hero-delay-3" aria-label="Desenvolvedor Front-End, Full Stack e Web">
+                    Desenvolvedor <span></span>
+                </h2>
+                <p class="txt4 hero-animate hero-delay-4">Desenvolvedor Web apaixonado por criar experiências digitais.</p>
+
+                <div class="botoes hero-animate hero-delay-5">
+                    <a href="#projects" class="btn-azul">Ver Projetos</a>
+                    <a href="#contato" class="btn">Contato</a>
+                </div>
+            </div>
+
+            <div class="hero-media" aria-label="Foto de apresentação">
+                <div class="hero-photo-frame">
+                    <img src="Ian.png" alt="Ian Erfurt Rezende" class="animate-slide-right hero-photo">
+                </div>
+            </div>
+        </div>
+
+        <a class="hero-scroll-hint" href="#sobre" aria-label="Ir para a seção Sobre">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- A partir daqui começa a nova identidade visual -->
+    <main class="portfolio-main">
+        <section id="sobre" class="modern-section about-section">
+            <div class="section-glow section-glow-one" aria-hidden="true"></div>
+            <div class="modern-container about-layout reveal">
+                <div class="about-copy">
+                    <span class="section-kicker">Quem sou</span>
+                    <h2 class="modern-title">Sobre <span>mim</span></h2>
+                    <p>
+                        Sou apaixonado por tecnologia e sempre busco transformar ideias em soluções práticas.
+                        Estou em formação técnica em Informática pelo Colégio Cotemig e atualmente estou terminando
+                        a segunda série do Colégio, desenvolvendo e aprimorando minhas habilidades na área de tecnologia.
+                    </p>
+                    <p>
+                        Já tive experiências em projetos acadêmicos e práticos que envolveram lógica de programação,
+                        bancos de dados, desenvolvimento de sistemas e Desenvolvimento Front-End. Meu objetivo é evoluir
+                        constantemente como profissional de TI e contribuir em projetos que gerem impacto real para
+                        pessoas e empresas.
+                    </p>
+
+                    <div class="about-actions">
+                        <a class="modern-button primary-button" href="https://docs.google.com/document/d/1dLyST-UietvR1T4mk_n7bnHF5I6LptZbHaThSfRIpYs/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+                            <span>Ver currículo</span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                        </a>
+                        <a class="modern-button ghost-button" href="https://github.com/IanRezende77" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="modern-button ghost-button" href="https://www.linkedin.com/in/ian-erfurt-70021536a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                </div>
+
+                <aside class="about-panel" aria-label="Resumo profissional">
+                    <div class="panel-orbit orbit-one"></div>
+                    <div class="panel-orbit orbit-two"></div>
+                    <div class="profile-chip">
+                        <span class="status-dot"></span>
+                        <span>Em constante evolução</span>
+                    </div>
+                    <div class="terminal-card">
+                        <div class="terminal-top">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="code-key">const</span> <span class="code-var">desenvolvedor</span> = {</p>
+                            <p class="code-indent">nome: <span class="code-string">"Ian Erfurt"</span>,</p>
+                            <p class="code-indent">foco: <span class="code-string">"Web & TI"</span>,</p>
+                            <p class="code-indent">formacao: <span class="code-string">"Cotemig"</span>,</p>
+                            <p class="code-indent">objetivo: <span class="code-string">"evoluir sempre"</span></p>
+                            <p>};</p>
+                        </div>
+                    </div>
+                    <div class="mini-stats">
+                        <div><strong>6</strong><span>projetos</span></div>
+                        <div><strong>5</strong><span>habilidades</span></div>
+                        <div><strong>100%</strong><span>curiosidade</span></div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="projects" class="modern-section projects-modern-section">
+            <div class="modern-container">
+                <div class="modern-heading reveal">
+                    <span class="section-kicker">O que já construí</span>
+                    <h2 class="modern-title">Meus <span>projetos</span></h2>
+                    <p>Uma seleção de projetos acadêmicos e práticos desenvolvidos durante minha evolução em tecnologia.</p>
+                </div>
+
+                <div class="project-grid-modern">
+                    <article class="project-card-modern reveal" data-tilt>
+                        <div class="project-preview preview-ecommerce">
+                            <div class="preview-browser">
+                                <div class="preview-bar"><span></span><span></span><span></span></div>
+                                <div class="ecommerce-ui">
+                                    <div class="ecommerce-nav"><b>SHOP</b><i></i><i></i><i></i></div>
+                                    <div class="ecommerce-hero"><div></div><span></span></div>
+                                    <div class="ecommerce-products"><i></i><i></i><i></i></div>
+                                </div>
+                            </div>
+                            <span class="project-number">01</span>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-title-row">
+                                <h3>Site E-commerce</h3>
+                                <a class="project-arrow" href="https://github.com/IanRezende77/site-E-commerce-" target="_blank" rel="noopener noreferrer" aria-label="Abrir Site E-commerce no GitHub">
+                                    <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                                </a>
+                            </div>
+                            <p>Site de vendas responsivo criado para praticar estruturação de páginas, estilização e interações no navegador.</p>
+                            <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card-modern reveal" data-tilt>
+                        <div class="project-preview preview-belara">
+                            <div class="preview-browser">
+                                <div class="preview-bar"><span></span><span></span><span></span></div>
+                                <div class="belara-ui">
+                                    <small>belara.</small>
+                                    <div class="belara-copy"><i></i><i></i><i></i></div>
+                                    <b>DESIGN<br>STUDIO</b>
+                                    <div class="belara-circle"></div>
+                                </div>
+                            </div>
+                            <span class="project-number">02</span>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-title-row">
+                                <h3>Belara Reproduzido</h3>
+                                <a class="project-arrow" href="https://github.com/IanRezende77/site-Belara-reproduzido" target="_blank" rel="noopener noreferrer" aria-label="Abrir Belara reproduzido no GitHub">
+                                    <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                                </a>
+                            </div>
+                            <p>Reprodução responsiva de um site de design, com foco em composição visual, tipografia, espaçamento e CSS.</p>
+                            <div class="tech-list"><span>HTML</span><span>CSS</span><span>Responsivo</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card-modern reveal" data-tilt>
+                        <div class="project-preview preview-bitmap">
+                            <div class="preview-browser">
+                                <div class="preview-bar"><span></span><span></span><span></span></div>
+                                <div class="bitmap-ui">
+                                    <div class="bitmap-title">BITMAP</div>
+                                    <div class="photo-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                                </div>
+                            </div>
+                            <span class="project-number">03</span>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-title-row">
+                                <h3>Bit-Map Reproduzido</h3>
+                                <a class="project-arrow" href="https://github.com/IanRezende77/site-bitmap-reproduzido" target="_blank" rel="noopener noreferrer" aria-label="Abrir Bit-Map reproduzido no GitHub">
+                                    <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                                </a>
+                            </div>
+                            <p>Reprodução de um site de fotografia com layout responsivo e atenção especial à organização visual de galerias.</p>
+                            <div class="tech-list"><span>HTML</span><span>CSS</span><span>Layout</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card-modern reveal" data-tilt>
+                        <div class="project-preview preview-pgrps">
+                            <div class="preview-browser">
+                                <div class="preview-bar"><span></span><span></span><span></span></div>
+                                <div class="pgrps-ui">
+                                    <div class="pgrps-top"><b>GRP</b><span></span><span></span><span></span></div>
+                                    <div class="pgrps-main"><div><small>PROCESSOS</small><strong>Governança<br>com clareza.</strong></div><i></i></div>
+                                    <div class="pgrps-cards"><i></i><i></i><i></i></div>
+                                </div>
+                            </div>
+                            <span class="project-number">04</span>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-title-row">
+                                <h3>Site PGRPS</h3>
+                                <a class="project-arrow" href="https://github.com/IanRezende77/Site_PGRPS" target="_blank" rel="noopener noreferrer" aria-label="Abrir Site PGRPS no GitHub">
+                                    <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                                </a>
+                            </div>
+                            <p>Site completo de apresentação de uma solução GRP/PGRPS, com áreas de processo, funcionalidades e demonstrações visuais.</p>
+                            <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card-modern reveal" data-tilt>
+                        <div class="project-preview preview-estoque">
+                            <div class="preview-browser">
+                                <div class="preview-bar"><span></span><span></span><span></span></div>
+                                <div class="estoque-ui">
+                                    <aside><b>SN</b><i></i><i></i><i></i><i></i></aside>
+                                    <div class="dashboard-ui">
+                                        <div class="dashboard-title"><span></span><small>ESTOQUE</small></div>
+                                        <div class="metric-row"><i></i><i></i><i></i></div>
+                                        <div class="table-ui"><b></b><b></b><b></b><b></b></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-number">05</span>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-title-row">
+                                <h3>SNPro Estoque</h3>
+                                <a class="project-arrow" href="https://github.com/IanRezende77/EstoqueSNPRO" target="_blank" rel="noopener noreferrer" aria-label="Abrir SNPro Estoque no GitHub">
+                                    <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                                </a>
+                            </div>
+                            <p>Sistema web de estoque com cadastro de produtos, tipos, equipamentos e controle de movimentações de entrada e saída.</p>
+                            <div class="tech-list"><span>Python</span><span>Flask</span><span>SQLAlchemy</span><span>SQLite</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card-modern reveal" data-tilt>
+                        <div class="project-preview preview-api">
+                            <div class="preview-browser">
+                                <div class="preview-bar"><span></span><span></span><span></span></div>
+                                <div class="api-ui">
+                                    <div class="api-sidebar"><b>API</b><i></i><i></i><i></i></div>
+                                    <div class="api-content">
+                                        <div><span class="method get">GET</span><i></i></div>
+                                        <div><span class="method post">POST</span><i></i></div>
+                                        <div><span class="method put">PUT</span><i></i></div>
+                                        <div><span class="method delete">DEL</span><i></i></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-number">06</span>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-title-row">
+                                <h3>Projeto API</h3>
+                                <a class="project-arrow" href="https://github.com/IanRezende77/Projeto_API" target="_blank" rel="noopener noreferrer" aria-label="Abrir Projeto API no GitHub">
+                                    <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                                </a>
+                            </div>
+                            <p>Projeto de API REST desenvolvido em PHP com Laravel, organizado para trabalhar entidades e operações de uma aplicação web.</p>
+                            <div class="tech-list"><span>PHP</span><span>Laravel</span><span>REST API</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="modern-section skills-modern-section">
+            <div class="section-glow section-glow-two" aria-hidden="true"></div>
+            <div class="modern-container">
+                <div class="modern-heading reveal">
+                    <span class="section-kicker">Tecnologias que utilizo</span>
+                    <h2 class="modern-title">Minhas <span>habilidades</span></h2>
+                    <p>Minha base atual de desenvolvimento, sempre em processo de evolução e aprofundamento.</p>
+                </div>
+
+                <div class="skills-modern-grid">
+                    <article class="skill-modern-card reveal skill-html" data-glow-card>
+                        <div class="skill-icon-wrap">
+                            <svg viewBox="0 0 128 128" aria-hidden="true"><path d="M19 8l8 90 37 11 37-11 8-90H19zm73 29H49l1 11h41l-3 34-24 7-24-7-2-22h12l1 13 13 4 13-4 1-14H37l-3-34h59l-1 12z"/></svg>
+                        </div>
+                        <div class="skill-info"><span>01</span><h3>HTML5</h3><p>Estrutura semântica e acessível para interfaces web.</p></div>
+                    </article>
+
+                    <article class="skill-modern-card reveal skill-css" data-glow-card>
+                        <div class="skill-icon-wrap">
+                            <svg viewBox="0 0 128 128" aria-hidden="true"><path d="M19 8l8 90 37 11 37-11 8-90H19zm71 21-2 12-38 16 36-1-4 30-18 6-19-6-1-15h12l1 7 8 2 8-2 1-11-31 1-1-11 35-15H41l-1-13h50z"/></svg>
+                        </div>
+                        <div class="skill-info"><span>02</span><h3>CSS3</h3><p>Layouts responsivos, animações e identidades visuais.</p></div>
+                    </article>
+
+                    <article class="skill-modern-card reveal skill-js" data-glow-card>
+                        <div class="skill-icon-wrap skill-letter-icon"><strong>JS</strong></div>
+                        <div class="skill-info"><span>03</span><h3>JavaScript</h3><p>Interatividade, manipulação do DOM e comportamento de interfaces.</p></div>
+                    </article>
+
+                    <article class="skill-modern-card reveal skill-csharp" data-glow-card>
+                        <div class="skill-icon-wrap skill-letter-icon"><strong>C#</strong></div>
+                        <div class="skill-info"><span>04</span><h3>C#</h3><p>Lógica de programação e construção de aplicações orientadas a objetos.</p></div>
+                    </article>
+
+                    <article class="skill-modern-card reveal skill-mysql" data-glow-card>
+                        <div class="skill-icon-wrap database-icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64"><ellipse cx="32" cy="14" rx="21" ry="8"/><path d="M11 14v13c0 4 9 8 21 8s21-4 21-8V14"/><path d="M11 27v13c0 4 9 8 21 8s21-4 21-8V27"/><path d="M11 40v10c0 4 9 8 21 8s21-4 21-8V40"/></svg>
+                        </div>
+                        <div class="skill-info"><span>05</span><h3>MySQL</h3><p>Modelagem, consultas e organização de dados relacionais.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="educacao" class="modern-section education-modern-section">
+            <div class="modern-container">
+                <div class="modern-heading reveal">
+                    <span class="section-kicker">Minha trajetória</span>
+                    <h2 class="modern-title">Formação <span>acadêmica</span></h2>
+                </div>
+
+                <div class="education-timeline reveal">
+                    <article class="timeline-item completed">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-meta"><span>2019 — 2024</span><b>Concluído</b></div>
+                            <h3>Ensino Fundamental - Ensino Médio</h3>
+                            <p>Colégio Coleguium</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item current">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-meta"><span>2025 — Presente</span><b>Cursando</b></div>
+                            <h3>Técnico em Informática</h3>
+                            <p>Colégio Cotemig</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="modern-section contact-modern-section">
+            <div class="modern-container contact-layout">
+                <div class="contact-copy reveal">
+                    <span class="section-kicker">Vamos conversar?</span>
+                    <h2 class="modern-title">Entre em <span>contato</span></h2>
+                    <p>Tem algum projeto em mente, oportunidade ou quer trocar uma ideia sobre tecnologia? Envie uma mensagem.</p>
+
+                    <div class="contact-links">
+                        <a href="mailto:ianerfurt@gmail.com">
+                            <span class="contact-icon">@</span>
+                            <span><small>Email</small><strong>ianerfurt@gmail.com</strong></span>
+                        </a>
+                        <a href="tel:+5531971165285">
+                            <span class="contact-icon">☎</span>
+                            <span><small>Telefone</small><strong>(31) 97116-5285</strong></span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ian-erfurt-70021536a/" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-icon">in</span>
+                            <span><small>LinkedIn</small><strong>Ian Erfurt</strong></span>
+                        </a>
+                        <a href="https://github.com/IanRezende77" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-icon">GH</span>
+                            <span><small>GitHub</small><strong>IanRezende77</strong></span>
+                        </a>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form-modern reveal" novalidate>
+                    <div class="form-topline"><span></span><span></span><span></span></div>
+                    <div class="form-row">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="subject">Assunto</label>
+                        <input type="text" id="subject" name="subject" placeholder="Sobre o que vamos conversar?" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+                    </div>
+                    <p id="errorMessage" class="form-message" role="alert"></p>
+                    <button class="modern-button primary-button submit-button" type="submit">
+                        <span>Enviar mensagem</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 18 9-18 9 4-9-4-9Zm4 9h14"/></svg>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="modern-footer">
+        <div class="modern-container footer-inner">
+            <div><strong>Ian Erfurt Rezende</strong><span>Desenvolvedor Web</span></div>
+            <p>© 2026 Ian Erfurt Rezende. Todos os direitos reservados.</p>
+            <a href="#hero">Voltar ao topo ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
